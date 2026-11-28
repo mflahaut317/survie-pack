@@ -1,8 +1,8 @@
 name = "PixelPotes"
-filename = "pixelpotes-1.5.1.jar"
+filename = "pixelpotes-1.5.2.jar"
 side = "client"
 
 [download]
-url = "https://github.com/mflahaut317/Mod-Chantier/releases/download/dernier/pixelpotes-1.5.1.jar"
+url = "https://github.com/mflahaut317/Mod-Chantier/releases/download/dernier/pixelpotes-1.5.2.jar"
 hash-format = "sha256"
-hash = "69aa9e26c7c1498bc9c53546d3ddfa69fb84b98d419d47d40b6f002963918424"
+hash = "7f46577118fa01aa8b1acf2dcc80ecbd20b4d1c28607d0cda7d2a155a106f0c0"

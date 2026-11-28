@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/evenements.pw.toml"
-hash = "f9b287d05130ec015afea1bba590cbd2dcd7270943f852ed7cfe0838d46faaaf"
+hash = "bf76cbb15edf0d3d3c328f4d1efb4e3ddead331a9f5db447fc6e7a72368980b3"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/pixelpotes.pw.toml"
-hash = "c544bae594bea783215f4ecc24f752f445561c752e99c4846e29e177320ebd34"
+hash = "f77248de145f760fceb7370f7e9170d165b3d2cba9a2d291016bbaffebe139d0"
 metafile = true
 
 [[files]]

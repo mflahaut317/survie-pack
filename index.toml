@@ -42,12 +42,12 @@ metafile = true
 
 [[files]]
 file = "mods/durabilite.pw.toml"
-hash = "dfaccbb721877831e705b8858e8f4420e008fd6fdf4c8f404f785f18f233be26"
+hash = "c42e57ffa38459b7fa7cb3aa6c6f048945d9089eee920bfb3ef470b87d178ef3"
 metafile = true
 
 [[files]]
 file = "mods/evenements.pw.toml"
-hash = "55990dbf238cbca1828d6850f5a9eed4ebffb504d40f69631acfb055633bb45b"
+hash = "e7c9b05e32544b317f4da1f4f6d8d3feb83094e23eefabaf83b743674afed57a"
 metafile = true
 
 [[files]]
@@ -122,7 +122,7 @@ metafile = true
 
 [[files]]
 file = "mods/souvenirs.pw.toml"
-hash = "e6a8ebb3c1f86ad5a91893e957515ecef1d6ad9d5c805de374e8c412a7d67226"
+hash = "bdd4da13829c3c52e8cdfa804bd35a74e7cba4a15c159845fa80a067294608a0"
 metafile = true
 
 [[files]]
@@ -147,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "mods/visage.pw.toml"
-hash = "fe8161ae162f186a4fd0937e465313682c9bb7937ccc209e7c5bb5823ef1c141"
+hash = "6ecd9c1b960caa0c09540cad269536e1e1270f4cf67651358aba00e5218481f8"
 metafile = true
 
 [[files]]

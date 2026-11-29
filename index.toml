@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/chantier.pw.toml"
-hash = "7f4f29ab560457b1400ef3be2435ca9b7fea7cfaa3942e368ddcd6dde3f24462"
+hash = "5394571beec71925ac02ba3c9f1aa5408d282730b04b529dd3dae3df5f2d3a97"
 metafile = true
 
 [[files]]

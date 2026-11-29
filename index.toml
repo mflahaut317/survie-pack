@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/evenements.pw.toml"
-hash = "4a3bd713b74400ee5ef159f6866c9c8b694d60d7ae35478d13b9ad03be45269e"
+hash = "9297f863dae0e6dabe496b0a1d89daea3a5b7b81df5651bba062792db8f53fad"
 metafile = true
 
 [[files]]

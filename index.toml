@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/chantier.pw.toml"
-hash = "7c66fa7bd2f8e054ab8eb453017623c0c25a6d9640f413c995014d6585818ce7"
+hash = "995050cc69ebf51544733dd6932f10bb03e866703370899bbadb8a8894e05889"
 metafile = true
 
 [[files]]
@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/evenements.pw.toml"
-hash = "12e5ba42dc7ecb72a04574dd1b21747fe839e75cbcdc7383da2eb53ef1294382"
+hash = "59980175e320abe846d390ca96ed59093a66d0608572ce1d8720e1410e8d78a2"
 metafile = true
 
 [[files]]

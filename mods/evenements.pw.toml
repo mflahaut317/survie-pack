@@ -1,8 +1,8 @@
 name = "Evenements"
-filename = "evenements-1.8.0.jar"
+filename = "evenements-1.9.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mflahaut317/Mod-Chantier/releases/download/dernier/evenements-1.8.0.jar"
+url = "https://github.com/mflahaut317/Mod-Chantier/releases/download/dernier/evenements-1.9.1.jar"
 hash-format = "sha256"
-hash = "76a28f33b9a19cb2c772a1250e0aa6a5976c481ca2cfa1022a8cebe009e258ad"
+hash = "708001562eb5acf14b2e9bc6fbdf3326ecab9fd0f4a4888dbab32d03a67bb1e1"

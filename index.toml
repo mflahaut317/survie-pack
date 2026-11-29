@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/chantier.pw.toml"
-hash = "5394571beec71925ac02ba3c9f1aa5408d282730b04b529dd3dae3df5f2d3a97"
+hash = "92171d8ea048f5238d2366ba0dd83759dceb040a5ea0bc6c0587ee8ffcc62f6a"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/pixelpotes.pw.toml"
-hash = "dda3e78b9e46f05dc5f40715bc37b0d6a375c9167f03d9fcf6b3a1b3718a2b54"
+hash = "1ad1e400f7a369822d09913377a8483bcc6d3a17eb61bc2185130f8859e9fd8b"
 metafile = true
 
 [[files]]

@@ -17,7 +17,7 @@ metafile = true
 
 [[files]]
 file = "mods/chantier.pw.toml"
-hash = "d4b8cd5efadb8544dfeafafa428187937871e975ca22bac859a105e84e6bece7"
+hash = "2e89071e8b92556cbbaaec984ac9707218ca9c7962e6c8901a9a06e6bc9ed27a"
 metafile = true
 
 [[files]]
@@ -47,7 +47,7 @@ metafile = true
 
 [[files]]
 file = "mods/evenements.pw.toml"
-hash = "9743a083f0e8c9e6536e19a820c5e1c6bc84c86127c957bf62ddf64f0b2d64e4"
+hash = "daa6fd2ed7d8794d6dfd28fdb4ba12e755ec8053db83ad95f94a6618ffb19f3b"
 metafile = true
 
 [[files]]
@@ -112,7 +112,7 @@ metafile = true
 
 [[files]]
 file = "mods/pixelpotes.pw.toml"
-hash = "0279a93e39ab61f317ce695ccf64cb51b5808dd715c4d5ce46d1d5c902bbe557"
+hash = "4d976d06220b176a9f896155d953550fb26f0204542bca2f6f0b648f84f29b3a"
 metafile = true
 
 [[files]]
@@ -122,7 +122,7 @@ metafile = true
 
 [[files]]
 file = "mods/souvenirs.pw.toml"
-hash = "51f19a8454eb423b70d55dc240c41d5a388259a67390b7d5516c96afe629763f"
+hash = "c08a2e4a9b66c01f5483d240b9a5ec9afa742b353f4d6afd20d52653bc11d4e1"
 metafile = true
 
 [[files]]
@@ -147,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "mods/visage.pw.toml"
-hash = "6ecd9c1b960caa0c09540cad269536e1e1270f4cf67651358aba00e5218481f8"
+hash = "6664d7c0cb391bde71329d1c7b56a638bb8dfbf8b4c9110c7a96b1c6c5427189"
 metafile = true
 
 [[files]]

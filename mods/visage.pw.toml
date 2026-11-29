@@ -1,8 +1,8 @@
 name = "Visage"
-filename = "visage-1.3.0.jar"
+filename = "visage-1.3.1.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mflahaut317/Mod-Chantier/releases/download/dernier/visage-1.3.0.jar"
+url = "https://github.com/mflahaut317/Mod-Chantier/releases/download/dernier/visage-1.3.1.jar"
 hash-format = "sha256"
-hash = "0679b40775578536e9b3357201aaa96755865e729d1915bf9e81d163ebae62d3"
+hash = "6343bdea981a6be3b500d666e4288aba8add8f91aa588e8ecc3641b9f27458ef"

@@ -1,8 +1,8 @@
 name = "Souvenirs"
-filename = "souvenirs-1.1.1.jar"
+filename = "souvenirs-1.1.2.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mflahaut317/Mod-Chantier/releases/download/dernier/souvenirs-1.1.1.jar"
+url = "https://github.com/mflahaut317/Mod-Chantier/releases/download/dernier/souvenirs-1.1.2.jar"
 hash-format = "sha256"
-hash = "1adddf355463a960eaac15debf001f0eb6375162f50dbfecb75570fb7d6724cd"
+hash = "3b19029e27b8e3fd914d8e59aa5c6378f51979905964fa593fb9131a245ecc77"

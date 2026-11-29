@@ -1,8 +1,8 @@
 name = "Chantier"
-filename = "chantier-2.18.9.jar"
+filename = "chantier-2.18.10.jar"
 side = "both"
 
 [download]
-url = "https://github.com/mflahaut317/Mod-Chantier/releases/download/dernier/chantier-2.18.9.jar"
+url = "https://github.com/mflahaut317/Mod-Chantier/releases/download/dernier/chantier-2.18.10.jar"
 hash-format = "sha256"
-hash = "1a844d60888d35c74a23f7e5c7c227052da3dcfda4729194d11846273a286b39"
+hash = "1bcfead99f4bcecb9b35f5737f9fc2231a7a19818e098b303413b72ec8bf3ab4"
